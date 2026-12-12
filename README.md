@@ -1,4 +1,4 @@
-# Plant_Biodiversity_Pro# Plant_Biodiversity_Project
+# Plant_Biodiversity_Project
 
 Analyse reproductible de données biologiques sur des plantes (TP1 : Recherche reproductible avec Git, GitHub et Jupyter).
 
